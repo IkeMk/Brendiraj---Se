@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="mk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Брендирај се — Дигитална трансформација за мали бизниси</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Брендирај се</h1>
+        <p class="tag">Дигитална трансформација за мали бизниси</p>
+      </div>
+      <nav class="nav">
+        <a href="#home">Почетна</a>
+        <a href="#about">За нас</a>
+        <a href="#services">Услуги</a>
+        <a href="#contact">Контакт</a>
+        <a class="btn-primary" href="#contact">Бесплатна анализа</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h2>Дигитализирај го твојот бизнис – без компликации, без ризик.</h2>
+          <p class="lead">Им помагаме на малите бизниси да направат вистински дигитален исчекор: од онлајн присуство до автоматизирани процеси кои носат резултати.</p>
+          <a class="btn-cta" href="#contact">Започни со бесплатна анализа</a>
+        </div>
+        <div class="hero-image" aria-hidden="true">
+          <div class="placeholder">Бизнис + Дигитал</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h3>Ние сме „Брендирај се“</h3>
+      <p>Нашата мисија е едноставна: Да им помогнеме на малите бизниси да станат поголеми, поефикасни и повидливи преку паметна дигитализација.</p>
+      <p>Работиме со локални претприемачи, занаетчии, и брендови што сакаат да растат — без непотребни технички компликации.</p>
+
+      <div class="testimonials">
+        <h4>Што велат нашите клиенти</h4>
+        <div class="carousel">
+          <div class="testimonial active">
+            <p>“Тимот од Брендирај се ни помогна да ја дигитализираме нарачката преку Instagram и WhatsApp. За два месеци имавме +150% повеќе клиенти!”</p>
+            <span>⭐️⭐️⭐️⭐️⭐️ — Винарија Захарчев“</span>
+          </div>
+          <div class="testimonial">
+            <p>“Онлајн закажувањето и автоматските потсетници ни заштедуваат часови секоја недела. Сега имаме повеќе време за клиенти!”</p>
+            <span>
+        = М Кар Македонија“</span>
+          </div>
+          <div class="testimonial">
+            <p>“Од веб-страна до CRM – сè ни поврзаа во една дигитална целина. Професионално и лесно за користење.”</p>
+            <span>
+              ⭐️⭐️⭐️⭐️⭐️ — Авенга Академија</span>
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button onclick="prevTestimonial()">‹</button>
+          <button onclick="nextTestimonial()">›</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services container">
+      <h3>Нашите решенија за вашиот раст</h3>
+      <p>Го дигитализираме вашиот бизнис со стратегија, алатки и автоматизација – прилагодено за вашиот буџет и цели.</p>
+
+      <div class="grid">
+        <div class="card">
+          <h4>🌐 Веб-страници</h4>
+          <p>Модерни, оптимизирани страници што градат доверба и претвораат посетители во клиенти.</p>
+        </div>
+        <div class="card">
+          <h4>⚙️ Дигитализација</h4>
+          <p>Воведуваме алатки за автоматизација на комуникација, резервации и финансии.</p>
+        </div>
+        <div class="card">
+          <h4>🤖 Автоматизација</h4>
+          <p>Системи што сами праќаат пораки, е-пошта или потсетници — додека вие се фокусирате на раст.</p>
+        </div>
+      </div>
+
+      <h4>Промотивни пакети</h4>
+      <table class="pricing">
+        <tr><th>Пакет</th><th>Вклучува</th><th>Цена</th></tr>
+        <tr><td><strong>Starter</strong></td><td>Веб-страна + основна дигитализација на присуство</td><td>✅ Бесплатна консултација</td></tr>
+        <tr><td><strong>Pro Growth</strong></td><td>Веб-страна + интеграција на алатки (CRM, календар, мејл маркетинг)</td><td>💸 Среден буџет</td></tr>
+        <tr><td><strong>Automation+</strong></td><td>Комплетна автоматизација + обука на персоналот</td><td>🔥 Прилагодена понуда</td></tr>
+      </table>
+      <a class="btn-secondary" href="#contact">Побарај понуда</a>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h3>Контакт</h3>
+      <p>Спремни сте за промена? Пополнете го формуларот и нашиот тим ќе ве контактира во рок од 24 часа.</p>
+      <form class="contact-form" onsubmit="handleForm(event)">
+        <label>Име <input type="text" name="name" required></label>
+        <label>Е-пошта <input type="email" name="email" required></label>
+        <label>Опис на потребата <textarea name="message" rows="4"></textarea></label>
+        <button type="submit" class="btn-primary">Испрати</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 Брендирај се — Со дигитална трансформација секој мал бизнис може да стане голема приказна.</p>
+      <div class="socials">
+        <a href="#">Facebook</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>
