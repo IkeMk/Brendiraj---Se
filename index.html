@@ -99,10 +99,11 @@
     <section id="contact" class="contact container">
       <h3>Контакт</h3>
       <p>Спремни сте за промена? Пополнете го формуларот и нашиот тим ќе ве контактира во рок од 24 часа.</p>
-      <form class="contact-form" onsubmit="handleForm(event)">
+      <form class="contact-form" id="contactForm">
         <label>Име <input type="text" name="name" required></label>
         <label>Е-пошта <input type="email" name="email" required></label>
-        <label>Опис на потребата <textarea name="message" rows="4"></textarea></label>
+        <label>Опис на потребата <textarea name="message" rows="4" required></textarea></label>
+        <input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off">
         <button type="submit" class="btn-primary">Испрати</button>
       </form>
     </section>
